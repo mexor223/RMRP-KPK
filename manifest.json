@@ -19,6 +19,11 @@
       "name": "ПК",
       "filename": "pk",
       "url": "https://raw.githubusercontent.com/mexor223/RMRP-KPK/main/documents/pk.md"
+    },
+    {
+      "name": "УПК",
+      "filename": "upk",
+      "url": "https://raw.githubusercontent.com/mexor223/RMRP-KPK/main/documents/upk.md"
     }
   ]
 }
