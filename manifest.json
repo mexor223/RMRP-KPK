@@ -1,1 +1,9 @@
-
+{
+  "documents": [
+    {
+      "name": "Уголовный кодекс",
+      "filename": "uk",
+      "url": "https://raw.githubusercontent.com/mexor223/RMRP-KPK/main/documents/uk.md"
+    }
+  ]
+}
